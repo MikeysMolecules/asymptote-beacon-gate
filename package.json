@@ -1,0 +1,25 @@
+{
+  "name": "beacon-telemetry-gate",
+  "version": "0.1.0",
+  "description": "Offline checker for Beacon JSON and JSONL telemetry: required event fields, timestamps, content markers, provenance notes, and leftover secret shaped values.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "beacon-telemetry-gate": "./bin/beacon-telemetry-gate.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
